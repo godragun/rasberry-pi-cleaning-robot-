@@ -1,3 +1,6 @@
+Here is the raw markdown code. Just copy everything below:
+
+```markdown
 # 🤖 Raspberry Pi Cleaning Robot + Robotic Arm
 
 [![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-4-C51A4A?logo=raspberrypi)](https://www.raspberrypi.org/)
@@ -68,3 +71,188 @@ Run the configuration tool:
 
 ```bash
 sudo raspi-config
+```
+
+Navigate to:
+> **Interface Options** → **SSH** → **Enable**
+
+### 3. Find Your Raspberry Pi IP Address
+
+On the Raspberry Pi terminal, run:
+
+```bash
+hostname -I
+```
+
+Note down the IP address (e.g., `192.168.1.45`).
+
+### 4. Connect via SSH
+
+From your Windows/Mac/Linux terminal:
+
+```bash
+ssh pi@<<raspberry-pi-ip-address>
+```
+
+**Example:**
+```bash
+ssh pi@192.168.1.45
+```
+
+> **Tip:** You can also set up [SSH key-based authentication](https://www.raspberrypi.com/documentation/computers/remote-access.html#passwordless-ssh-access) for passwordless login.
+
+---
+
+## 📷 Camera Configuration
+
+### Enable the Camera Interface
+
+```bash
+sudo raspi-config
+```
+
+Navigate to:
+> **Interface Options** → **Camera** → **Enable**
+
+Reboot the Pi after enabling.
+
+### Test the Camera
+
+Preview live feed:
+```bash
+libcamera-hello
+```
+
+Capture a test image:
+```bash
+libcamera-jpeg -o test.jpg
+```
+
+### Camera Use Cases
+- ✅ Real-time video streaming
+- ✅ Object detection assistance
+- ✅ Monitoring robot movement and surroundings
+
+---
+
+## ⚙️ Software & Technologies
+
+| Technology | Purpose |
+|------------|---------|
+| **Raspberry Pi 4** | Main embedded controller |
+| **Python 3** | Primary programming language |
+| **GPIO Zero / RPi.GPIO** | GPIO pin control for motors and servos |
+| **SSH** | Secure remote shell access |
+| **Pi Camera Module** | Visual feedback and computer vision |
+| **OpenCV** *(optional)* | Object detection and image processing |
+
+---
+
+## 🛠️ Installation
+
+### 1. Clone the Repository (or transfer files)
+
+```bash
+# On your Raspberry Pi via SSH
+git clone https://github.com/yourusername/pi-cleaning-robot.git
+cd pi-cleaning-robot
+```
+
+### 2. Install Python Dependencies
+
+```bash
+sudo apt update
+sudo apt install python3-pip python3-venv libcamera-dev -y
+
+pip3 install gpiozero RPi.GPIO picamera2 opencv-python
+```
+
+---
+
+## 🎮 Usage
+
+### 1. Power On the Robot
+- Connect the Raspberry Pi to power
+- Ensure the Pi is connected to the same network as your laptop
+
+### 2. SSH into the Raspberry Pi
+
+```bash
+ssh pi@<<raspberry-pi-ip-address>
+```
+
+### 3. Navigate to the Project Directory
+
+```bash
+cd ~/pi-cleaning-robot
+```
+
+### 4. Run the Main Control Script
+
+```bash
+python3 main.py
+```
+
+---
+
+## 🔌 GPIO Pinout
+
+| Pin | Component | Type |
+|-----|-----------|------|
+| GPIO 17 | DC Motor A (Forward) | Output |
+| GPIO 18 | DC Motor A (Backward) | Output |
+| GPIO 22 | DC Motor B (Forward) | Output |
+| GPIO 23 | DC Motor B (Backward) | Output |
+| GPIO 24 | Vacuum Motor | Output |
+| GPIO 25 | Servo 1 (Base) | PWM |
+| GPIO 26 | Servo 2 (Shoulder) | PWM |
+| GPIO 27 | Servo 3 (Elbow) | PWM |
+| GPIO 16 | Servo 4 (Gripper) | PWM |
+
+> **Note:** Adjust pin numbers in `config.py` or `main.py` based on your actual wiring.
+
+---
+
+## 📁 Project Structure
+
+```
+pi-cleaning-robot/
+├── main.py              # Main control loop
+├── robot.py             # Robot movement & vacuum logic
+├── arm.py               # Robotic arm servo control
+├── camera.py            # Camera streaming & capture
+├── config.py            # Pin configuration & settings
+├── requirements.txt     # Python dependencies
+├── README.md            # This file
+└── docs/
+    └── wiring-diagram.png
+```
+
+---
+
+## 🐛 Troubleshooting
+
+| Issue | Solution |
+|-------|----------|
+| **SSH connection refused** | Ensure SSH is enabled in `raspi-config` and Pi is on the same network |
+| **Camera not detected** | Check ribbon cable connection. Run `libcamera-hello` to verify |
+| **Permission denied on GPIO** | Run script with `sudo` or add user to `gpio` group: `sudo usermod -a -G gpio pi` |
+| **Motors not responding** | Verify motor driver power supply is connected and sufficient current is available |
+| **Servo jitter** | Use a separate 5V power supply for servos; do not power from Pi 5V pin |
+
+---
+
+## 📜 License
+
+This project is open-source and available under the [MIT License](LICENSE).
+
+---
+
+## 🙋‍♂️ Author
+
+**Your Name** — [@yourgithub](https://github.com/yourgithub)
+
+---
+
+> **Happy Building!** 🤖✨
+```
