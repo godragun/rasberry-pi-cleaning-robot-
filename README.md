@@ -1,6 +1,4 @@
-Here is the raw markdown code. Just copy everything below:
 
-```markdown
 # 🤖 Raspberry Pi Cleaning Robot + Robotic Arm
 
 [![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-4-C51A4A?logo=raspberrypi)](https://www.raspberrypi.org/)
