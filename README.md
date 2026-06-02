@@ -244,13 +244,3 @@ pi-cleaning-robot/
 
 This project is open-source and available under the [MIT License](LICENSE).
 
----
-
-## 🙋‍♂️ Author
-
-**Your Name** — [@yourgithub](https://github.com/yourgithub)
-
----
-
-> **Happy Building!** 🤖✨
-```
