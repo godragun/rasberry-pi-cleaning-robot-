@@ -46,7 +46,7 @@ This project integrates a mobile cleaning platform with a multi-axis robotic arm
 
 | Component | Description |
 |-----------|-------------|
-| **Raspberry Pi 4** | Main controller board |
+| **Raspberry Pi 5** | Main controller board |
 | **Raspberry Pi Camera Module** | For video streaming and object detection |
 | **DC Motors** | Drive wheels and vacuum mechanism |
 | **Servo Motors** | Robotic arm joints |
