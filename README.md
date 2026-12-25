@@ -12,6 +12,7 @@ A Raspberry Pi–based robotic system that combines a **vacuum cleaning robot** 
 ## 📋 Table of Contents
 
 - [Overview](#-overview)
+- [Robot Gallery](#-robot-gallery)
 - [Features](#-key-features)
 - [Hardware Requirements](#-hardware-requirements)
 - [System Setup](#-system-setup)
@@ -28,6 +29,16 @@ A Raspberry Pi–based robotic system that combines a **vacuum cleaning robot** 
 ## 📌 Overview
 
 This project integrates a mobile cleaning platform with a multi-axis robotic arm, all controlled by a Raspberry Pi 4. The system is designed to be operated **headlessly** — no monitor or keyboard required on the Pi itself. All control is done remotely through an SSH connection from a laptop, with real-time video streaming from the Pi Camera Module for visual feedback and object detection.
+
+---
+
+## 🖼️ Robot Gallery
+
+| Front 3/4 View | Side Profile View |
+|:---:|:---:|
+| ![Robot Front 3/4 View](images/robot-front-view.jpg) | ![Robot Side Profile View](images/robot-side-view.jpg) |
+
+*Tracked tank chassis with RPLiDAR, Raspberry Pi, camera module, 18650 power pack, and 6-DOF robotic arm with gripper.*
 
 ---
 
