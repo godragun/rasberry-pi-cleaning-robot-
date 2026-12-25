@@ -34,11 +34,11 @@ This project integrates a mobile cleaning platform with a multi-axis robotic arm
 
 ## 🖼️ Robot Gallery
 
-| Front 3/4 View | Side Profile View |
-|:---:|:---:|
-| ![Robot Front 3/4 View](images/robot-front-view.jpg) | ![Robot Side Profile View](images/robot-side-view.jpg) |
+| Front 3/4 View | Side Profile View | Raspberry Pi 5 & Camera Hardware |
+|:---:|:---:|:---:|
+| ![Robot Front 3/4 View](images/robot-front-view.jpg) | ![Robot Side Profile View](images/robot-side-view.jpg) | ![Raspberry Pi 5, Active Cooler, Camera Modules & 3D-Printed Enclosure](images/raspberry-pi-components.jpg) |
 
-*Tracked tank chassis with RPLiDAR, Raspberry Pi, camera module, 18650 power pack, and 6-DOF robotic arm with gripper.*
+*Tracked tank chassis with RPLiDAR, Raspberry Pi 5 (with active cooler & 3D-printed enclosure), ArduCam / Pi camera modules, 18650 power pack, and 6-DOF robotic arm with gripper.*
 
 ---
 
